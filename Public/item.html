@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#000000">
+  <title>Item | Fashione Catalogue</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#item">Skip to the item</a>
+
+  <header>
+    <a class="logo" href="index.html"><img src="images/logo.svg" alt="" width="28" height="28"><h1>Fashione Catalogue</h1></a>
+    <nav aria-label="Main menu">
+      <a href="index.html">Catalogue</a>
+      <a href="wishlist.html">Wishlist</a>
+      <a href="add.html">Add item</a>
+    </nav>
+  </header>
+
+  <main>
+    <p><a href="index.html">Back to the catalogue</a></p>
+    <article id="item" class="detail"></article>
+    <p id="message" role="status" aria-live="polite"></p>
+  </main>
+
+  <script src="js/pwa.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/item.js"></script>
+</body>
+</html>

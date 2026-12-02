@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#000000">
+  <title>Fashione Catalogue | Add an item</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#addForm">Skip to the form</a>
+
+  <header>
+    <a class="logo" href="index.html"><img src="images/logo.svg" alt="" width="28" height="28"><h1>Fashione Catalogue</h1></a>
+    <nav aria-label="Main menu">
+      <a href="index.html">Catalogue</a>
+      <a href="wishlist.html">Wishlist</a>
+      <a href="add.html" aria-current="page">Add item</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Add a new item</h2>
+
+    <form id="addForm">
+      <div class="field">
+        <label for="item_name">Item name</label>
+        <input id="item_name" type="text" maxlength="80" required>
+      </div>
+
+      <div class="field">
+        <label for="brand_id">Brand</label>
+        <select id="brand_id" required><option value="">Choose a brand</option></select>
+      </div>
+
+      <div class="field">
+        <label for="category_id">Category</label>
+        <select id="category_id" required><option value="">Choose a category</option></select>
+      </div>
+
+      <div class="field">
+        <label for="colour">Colour</label>
+        <input id="colour" type="text" maxlength="20" required>
+      </div>
+
+      <div class="field">
+        <label for="gender">Gender</label>
+        <select id="gender" required>
+          <option value="">Choose a gender</option>
+          <option>Male</option>
+          <option>Female</option>
+          <option>Unisex</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label for="price">Price ($)</label>
+        <input id="price" type="number" min="0" step="0.01" required>
+      </div>
+
+      <div class="field">
+        <label for="image_file">Photo file name (optional, for example coat.jpg)</label>
+        <input id="image_file" type="text" maxlength="100" pattern="[A-Za-z0-9_\-]+\.(jpg|jpeg|png|webp)">
+      </div>
+
+      <div class="field">
+        <label for="alt_text">Describe the item (for people using screen readers)</label>
+        <input id="alt_text" type="text" maxlength="150" required>
+      </div>
+
+      <fieldset>
+        <legend>Style tags</legend>
+        <div id="tagBox" class="tag-box"></div>
+      </fieldset>
+
+      <div class="buttons">
+        <button type="submit">Save item</button>
+      </div>
+    </form>
+
+    <p id="message" role="status" aria-live="polite"></p>
+  </main>
+
+  <script src="js/pwa.js"></script>
+  <script src="js/add.js"></script>
+</body>
+</html>
